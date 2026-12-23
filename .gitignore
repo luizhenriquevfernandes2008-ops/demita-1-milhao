@@ -1,0 +1,7 @@
+.godot/
+__pycache__/
+*.blend
+*.blend1
+fotos/
+build/
+*.zip

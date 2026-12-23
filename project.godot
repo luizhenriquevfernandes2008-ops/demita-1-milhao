@@ -1,0 +1,35 @@
+config_version=5
+
+[application]
+config/name="Demita 1 Milhão de Funcionários"
+run/main_scene="res://main.tscn"
+config/icon="res://assets/ui/ic_kick.png"
+boot_splash/bg_color=Color(0.106, 0.122, 0.227, 1)
+boot_splash/show_image=false
+config/features=PackedStringArray("4.8", "Forward Plus")
+
+[autoload]
+Game="*res://scripts/game.gd"
+Config="*res://scripts/config.gd"
+Sfx="*res://scripts/sfx.gd"
+Rede="*res://scripts/rede.gd"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[gui]
+theme/custom_font="res://assets/fontes/NotoSans-Bold.ttf"
+
+[layer_names]
+3d_physics/layer_1="mundo"
+3d_physics/layer_2="funcionarios"
+3d_physics/layer_3="jogador"
+3d_physics/layer_4="barreira"
+
+[rendering]
+anti_aliasing/quality/msaa_3d=1
+scaling_3d/mode=1
+scaling_3d/scale=0.77

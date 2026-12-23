@@ -1,0 +1,39 @@
+DEMITA 1 MILHÃO DE FUNCIONÁRIOS
+===============================
+
+COMO ABRIR
+  Windows: extraia o zip e abra "Demita 1 Milhao.exe".
+    O jogo não tem assinatura digital, então o Windows pode mostrar um aviso
+    azul na primeira vez. Se você confia em quem te mandou, clique em
+    "Mais informações" e depois em "Executar assim mesmo".
+  Linux: extraia o zip e abra "demita.x86_64".
+    Se não abrir, rode: chmod +x demita.x86_64
+
+CONTROLES
+  WASD anda | Shift corre | Espaço pula | Mouse olha
+  Clique chuta (pode segurar) | E compra no totem
+  Botão direito sopra e Q faz a reunião surpresa (depois de comprar)
+  Esc pausa
+
+JOGAR COM AMIGOS (até 4)
+  1. Uma pessoa abre "Jogar com amigos", cria a sala e manda o código.
+  2. Os outros entram em "Jogar com amigos" e digitam o código.
+  A empresa é a de quem criou a sala. A sua continua guardada.
+  Todo mundo precisa ter a mesma versão do jogo.
+
+NÃO CONECTOU?
+  - Quem criou a sala precisa deixar o jogo passar no firewall.
+  - Na mesma casa, usem o mesmo Wi-Fi e o mesmo código.
+  - Pela internet, o jogo tenta abrir a porta 24545 (UDP) sozinho. Se o
+    roteador não deixar, abra essa porta nele para o seu computador.
+  - Algumas operadoras não permitem abrir porta. Nesse caso, usem um programa
+    de rede virtual (Radmin VPN, ZeroTier ou Tailscale), entrem todos na mesma
+    rede e digitem o IP de quem criou a sala no lugar do código.
+
+PESOU?
+  Em Opções, mude a qualidade gráfica para "leve".
+
+CRÉDITOS
+  Feito com Godot Engine (licença MIT, godotengine.org/license) e Blender.
+  Sons: gravações CC0 do BigSoundBank e do OpenGameArt.
+  Fontes: Lilita One (OFL) e Noto Sans.

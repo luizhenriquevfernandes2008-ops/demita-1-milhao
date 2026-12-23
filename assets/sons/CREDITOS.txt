@@ -1,0 +1,7 @@
+Todos os efeitos foram montados (art/sons.py) a partir de gravações CC0, de uso livre, inclusive comercial:
+
+BigSoundBank (Joseph Sardin) - https://bigsoundbank.com - molas, telefone, vidro, grito Wilhelm, aspirador, aplausos
+OpenGameArt - https://opengameart.org
+  Kenney (www.kenney.nl) - Interface Sounds, Casino Audio, 50 RPG sound effects
+  rubberduck - 100 CC0 SFX, 100 CC0 SFX #2, 75 CC0 breaking/falling/hit, 25 CC0 bang/firework, 30 CC0 SFX loops
+  "Male Grunt/Yelling sounds", "Female RPG Voice Starter Pack", "Swishes Sound Pack", "37 hits/punches"
